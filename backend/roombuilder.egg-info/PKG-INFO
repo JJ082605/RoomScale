@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: roombuilder
+Version: 0.1.0
+Requires-Python: >=3.14
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: pydantic>=2
+Requires-Dist: httpx
+Requires-Dist: shapely
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: keyring
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

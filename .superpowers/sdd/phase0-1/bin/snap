@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Usage: snap LABEL  -> copies project tree (minus heavy/generated dirs) to snapshots/LABEL
+set -euo pipefail
+P="/Users/pigeon/Project Heather"; W="$P/.superpowers/sdd/phase0-1"
+dest="$W/snapshots/$1"; rm -rf "$dest"; mkdir -p "$dest"
+rsync -a \
+  --exclude '/venv' --exclude '/.superpowers' --exclude 'node_modules' --exclude '.DS_Store' \
+  --exclude '__pycache__' --exclude '.pytest_cache' --exclude '*.egg-info' --exclude 'dist' \
+  --exclude 'test-results' --exclude 'playwright-report' --exclude '.vite' \
+  "$P/" "$dest/"
+echo "snapshot $1 -> $dest"
