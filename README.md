@@ -1,4 +1,4 @@
-# Room Builder
+# RoomScale
 
 A local web app for planning real rooms with **exact dimensions**. You draw a room, enter tape-measure numbers, and the app works out the true geometry (walls, corners, doors, windows, ceiling, beams) and shows it in 2D and 3D. React + TypeScript + Vite frontend, FastAPI backend, everything stored as JSON files on your machine.
 
@@ -80,4 +80,3 @@ The e2e config picks the venv interpreter for your OS automatically. Playwright 
 - The visuals (2D plan, 3D view) are only checked by hand; the automated tests cover behavior, not looks.
 - The 3D view can show cosmetic artifacts at some corners.
 - IKEA/catalog, photo capture, and AI fill are not built yet.
-# RoomScale
