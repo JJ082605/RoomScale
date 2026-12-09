@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+
+# Test output
+frontend/test-results/
+frontend/playwright-report/
+
+# Local agent working files
+.superpowers/
